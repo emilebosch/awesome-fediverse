@@ -2,6 +2,7 @@
 
 A curated, collaborative list of awesome Fediverse resources for getting ramped up in the Fediverse.
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for Fediverse platform workflow orchestration, automated decentralized social management, and multi-agent coordination. MIT licensed.
 ## What's the fediverse?
 
 The Fediverse is a network of social networking [applications](#applications) that communicate with each other via a set of [protocols](#protocols). The servers hosting an application are called a _node_ or instance and can host multiple users.
