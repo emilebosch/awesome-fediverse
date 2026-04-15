@@ -16,6 +16,7 @@ Here are some resources to get you started:
 These products rule the fediverse.
 
 - [Mastodon](https://joinmastodon.org) - Ruby based twitter clone - Follow friends and discover new ones among more than 2M people. Publish anything you want: links, pictures, text, video. All on a platform that is community-owned and ad-free.
+  - [mastodon-shopsavvy-bot](https://github.com/shopsavvy/mastodon-shopsavvy-bot) - A Mastodon bot that posts deals, responds to price check mentions, and shares price drop alerts to the fediverse
   - [Mastodon Glitch Edition (glitch-soc)](https://glitch-soc.github.io/docs/) - a Mastodon fork with additional features such as rich text formatting and local-only toots
   - [Hometown](https://github.com/hometown-fork/hometown) - a lightweight fork of Mastodon that supports local-only toots and more content types
 - [PixelFed](https://pixelfed.org/) - PHP based instagram clone. A free and ethical photo sharing platform.
